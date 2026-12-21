@@ -1,0 +1,5 @@
+fault_type,faulty_windows,rf_recall
+aileron,324,0.179
+elevator,24,0.0
+engine,361,0.936
+rudder,69,0.536
